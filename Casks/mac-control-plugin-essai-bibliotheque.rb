@@ -1,10 +1,10 @@
 cask "mac-control-plugin-essai-bibliotheque" do
-  version "1.0.0"
-  sha256 "9973abe6d943ca859bf2cd3c140cad515949f5b9ab6f8e13dc7b3f0c94045c23"
+  version "2026.1202.959"
+  sha256 "6a18cd621620842917a67668aad6c50d8274d6fdf52a63914f3f7d4bdf5d371f"
 
   url "https://github.com/PradalCyril/homebrew-essai-public-macc-063/releases/download/essai-bibliotheque-#{version}/essai-bibliotheque-#{version}.zip"
   name "Essai bibliothèque"
-  desc "d"
+  desc "Un plugin d'essai des bibliothèques, sans effet"
   homepage "https://github.com/PradalCyril/homebrew-essai-public-macc-063"
 
   artifact "essai-bibliotheque.mcplugin",
